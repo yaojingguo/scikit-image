@@ -1828,8 +1828,9 @@ class EuclideanTransform(ProjectiveTransform):
          [0   0   1 ]]
 
     The Euclidean transformation is a rigid transformation with rotation and
-    translation parameters. The similarity transformation extends the Euclidean
-    transformation with a single scaling factor.
+    translation parameters. It applies the transformation in the following
+    order: rotation, translation. The similarity transformation extends the
+    Euclidean transformation with a single scaling factor.
 
     In 2D and 3D, the transformation parameters may be provided either via
     `matrix`, the homogeneous transformation matrix, above, or via the
